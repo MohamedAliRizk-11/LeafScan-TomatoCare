@@ -1,0 +1,67 @@
+
+# Python environments
+**/.venv/
+**/venv/
+**/__pycache__/
+*.py[cod]
+
+# Logs and local secrets
+*.log
+.env
+.env.*
+!.env.example
+
+# Flutter generated files
+**/.dart_tool/
+**/build/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/coverage/
+
+# IDE files
+**/.idea/
+*.iml
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+
+
+# Python environments and cache
+**/.venv/
+**/venv/
+**/__pycache__/
+*.py[cod]
+
+# Dataset archives and raw datasets
+TomatoCare_Submission/Dataset/*.zip
+TomatoCare_Submission/Dataset/raw/
+
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Flutter generated files
+**/.dart_tool/
+**/build/
+**/coverage/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+
+# IDE
+**/.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,20 @@
+{
+  "method": "RMS Euclidean distance in frozen StandardScaler feature space to nearest TRAIN class centroid",
+  "fitted_data": "original TRAIN split only; standalone diagnostic centroids, production classifier unchanged",
+  "cutoff_source": "99th percentile of half of original VALIDATION split; deterministic stratified 50/50 split",
+  "cutoff": 1.739196538925171,
+  "held_out_validation_count": 1360,
+  "held_out_validation_rejected": 19,
+  "held_out_validation_false_reject_rate_positive": 0.013970588235294118,
+  "combined_confidence_and_distance_gate_held_out_validation": {
+    "accepted": 1082,
+    "rejected": 278,
+    "coverage": 0.7955882352941176,
+    "false_reject_rate_positive": 0.20441176470588235,
+    "accuracy_accepted": 0.9916820702402958
+  },
+  "synthetic_random_noise_distance": 31.938732147216797,
+  "synthetic_random_noise_rejected": true,
+  "deployable_by_predeclared_criteria": true,
+  "limitation": "A positive-only PlantVillage-derived centroid screen is not validated for arbitrary OOD content or tomato species identity."
+}

@@ -1,0 +1,36 @@
+{
+  "dataset": "original VALIDATION split only",
+  "validation_images": 2719,
+  "development_images": 1359,
+  "held_out_validation_images": 1360,
+  "selection_rule": "maximize development coverage subject to >=99% accepted accuracy; thresholds searched over p_top1 and p_top1-p_top2 quantiles",
+  "thresholds": {
+    "min_top1_probability": 0.35530939686006346,
+    "min_top1_margin": 0.951238230968827,
+    "coverage": 0.7799852832965416,
+    "accepted_accuracy": 0.9924528301886792
+  },
+  "held_out_validation": {
+    "accepted": 1100,
+    "rejected": 260,
+    "coverage": 0.8088235294117647,
+    "accuracy_all": 0.9580882352941177,
+    "accuracy_accepted": 0.9918181818181818,
+    "false_reject_rate_positive": 0.19117647058823528
+  },
+  "probability_diagnostics_holdout": {
+    "multiclass_brier_score": 0.061514043438038506,
+    "top_label_expected_calibration_error_10_bins": 0.009753412276198636,
+    "mean_top1_probability": 0.9658539028118186,
+    "top1_probability_percentiles": [
+      0.37796523810593957,
+      0.7473628110586635,
+      0.9865679011400774,
+      0.9988839613934777,
+      0.9999311213367285,
+      0.9999999099922646,
+      1.0
+    ]
+  },
+  "limitation": "This positive-only split cannot estimate false acceptance or OOD rejection. Threshold predicts class correctness on PlantVillage-like validation images only."
+}

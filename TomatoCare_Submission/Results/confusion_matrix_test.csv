@@ -1,0 +1,11 @@
+,bacterial_spot,early_blight,healthy,late_blight,leaf_mold,septoria_leaf_spot,spider_mites_two_spotted_spider_mite,target_spot,tomato_mosaic_virus,tomato_yellow_leaf_curl_virus
+bacterial_spot,310,4,0,3,0,0,0,1,0,2
+early_blight,4,130,0,13,1,0,0,1,0,1
+healthy,0,0,237,0,0,0,1,0,0,0
+late_blight,1,12,0,263,1,5,1,2,0,0
+leaf_mold,0,1,0,1,138,2,0,0,0,1
+septoria_leaf_spot,3,1,0,5,1,252,1,2,0,1
+spider_mites_two_spotted_spider_mite,0,1,0,0,0,0,235,15,0,1
+target_spot,1,1,1,1,0,0,8,199,0,0
+tomato_mosaic_virus,0,0,0,0,2,1,0,0,53,0
+tomato_yellow_leaf_curl_virus,5,3,0,3,0,1,1,1,0,790

@@ -1,0 +1,231 @@
+{
+  "split": "only original VALIDATION; deterministic stratified seed 20261201",
+  "dev_n": 1359,
+  "holdout_n": 1360,
+  "rejections_holdout": 293,
+  "rejection_rule_counts": {
+    "low_quality_image": 15,
+    "out_of_feature_range": 19,
+    "uncertain_prediction": 259
+  },
+  "per_class": {
+    "bacterial_spot": {
+      "n": 160,
+      "rejected": 32,
+      "rejection_rate": 0.2,
+      "reason_counts": {
+        "accepted": 128,
+        "uncertain_prediction": 32
+      }
+    },
+    "early_blight": {
+      "n": 75,
+      "rejected": 31,
+      "rejection_rate": 0.41333333333333333,
+      "reason_counts": {
+        "accepted": 44,
+        "uncertain_prediction": 31
+      }
+    },
+    "healthy": {
+      "n": 119,
+      "rejected": 9,
+      "rejection_rate": 0.07563025210084033,
+      "reason_counts": {
+        "accepted": 110,
+        "uncertain_prediction": 9
+      }
+    },
+    "late_blight": {
+      "n": 141,
+      "rejected": 57,
+      "rejection_rate": 0.40425531914893614,
+      "reason_counts": {
+        "accepted": 84,
+        "out_of_feature_range": 17,
+        "uncertain_prediction": 40
+      }
+    },
+    "leaf_mold": {
+      "n": 71,
+      "rejected": 14,
+      "rejection_rate": 0.19718309859154928,
+      "reason_counts": {
+        "accepted": 57,
+        "out_of_feature_range": 2,
+        "uncertain_prediction": 12
+      }
+    },
+    "septoria_leaf_spot": {
+      "n": 133,
+      "rejected": 35,
+      "rejection_rate": 0.2631578947368421,
+      "reason_counts": {
+        "accepted": 98,
+        "uncertain_prediction": 35
+      }
+    },
+    "spider_mites_two_spotted_spider_mite": {
+      "n": 126,
+      "rejected": 29,
+      "rejection_rate": 0.23015873015873015,
+      "reason_counts": {
+        "accepted": 97,
+        "uncertain_prediction": 29
+      }
+    },
+    "target_spot": {
+      "n": 105,
+      "rejected": 28,
+      "rejection_rate": 0.26666666666666666,
+      "reason_counts": {
+        "accepted": 77,
+        "uncertain_prediction": 28
+      }
+    },
+    "tomato_mosaic_virus": {
+      "n": 28,
+      "rejected": 3,
+      "rejection_rate": 0.10714285714285714,
+      "reason_counts": {
+        "accepted": 25,
+        "uncertain_prediction": 3
+      }
+    },
+    "tomato_yellow_leaf_curl_virus": {
+      "n": 402,
+      "rejected": 55,
+      "rejection_rate": 0.13681592039800994,
+      "reason_counts": {
+        "accepted": 347,
+        "low_quality_image": 15,
+        "uncertain_prediction": 40
+      }
+    }
+  },
+  "rejected_image_statistics": {
+    "gray_mean": {
+      "n": 293,
+      "mean": 112.20687704769824,
+      "median": 116.20243835449219,
+      "p10": 92.18670654296875,
+      "p90": 132.98728637695314
+    },
+    "gray_std": {
+      "n": 293,
+      "mean": 39.94214893165442,
+      "median": 40.96123717450528,
+      "p10": 24.615480214219396,
+      "p90": 55.06211483979205
+    },
+    "laplacian_variance": {
+      "n": 293,
+      "mean": 3872.656056974994,
+      "median": 3221.883539484581,
+      "p10": 228.22684733252973,
+      "p90": 8349.247913893127
+    },
+    "distance": {
+      "n": 293,
+      "mean": 0.9959140997697876,
+      "median": 0.8850092887878418,
+      "p10": 0.7379623770713806,
+      "p90": 1.3080846548080447
+    },
+    "top1_probability": {
+      "n": 293,
+      "mean": 0.8525948434293151,
+      "median": 0.9248114584285477,
+      "p10": 0.613035832176381,
+      "p90": 0.9999578566782138
+    },
+    "margin": {
+      "n": 293,
+      "mean": 0.7290370815114695,
+      "median": 0.8641401488000757,
+      "p10": 0.2834493865333843,
+      "p90": 0.9999196868847038
+    }
+  },
+  "accepted_image_statistics": {
+    "gray_mean": {
+      "n": 1067,
+      "mean": 116.12239528037503,
+      "median": 115.91415405273438,
+      "p10": 98.16819763183594,
+      "p90": 132.40582885742188
+    },
+    "gray_std": {
+      "n": 1067,
+      "mean": 37.5020775042208,
+      "median": 37.89695703953341,
+      "p10": 22.996612413852045,
+      "p90": 51.21591895551359
+    },
+    "laplacian_variance": {
+      "n": 1067,
+      "mean": 4147.247620013201,
+      "median": 2600.902288790792,
+      "p10": 124.41814177199268,
+      "p90": 9411.051681319019
+    },
+    "distance": {
+      "n": 1067,
+      "mean": 0.8977313099224766,
+      "median": 0.8630509972572327,
+      "p10": 0.7265113115310669,
+      "p90": 1.1304222345352173
+    },
+    "top1_probability": {
+      "n": 1067,
+      "mean": 0.996955031583209,
+      "median": 0.9995407776202285,
+      "p10": 0.9895789873213098,
+      "p90": 0.9999981395066823
+    },
+    "margin": {
+      "n": 1067,
+      "mean": 0.9947039730918259,
+      "median": 0.9991965945297294,
+      "p10": 0.9816082400123985,
+      "p90": 0.9999968652006462
+    }
+  },
+  "development_operating_points_only": {
+    "0.98": {
+      "dev_accepted": 1223,
+      "dev_accuracy": 0.9803761242845462,
+      "target_dev_accuracy": 0.98,
+      "dev_coverage": 0.9188580015026296
+    },
+    "0.985": {
+      "dev_accepted": 1177,
+      "dev_accuracy": 0.9855564995751912,
+      "target_dev_accuracy": 0.985,
+      "dev_coverage": 0.8842975206611571
+    },
+    "0.99": {
+      "dev_accepted": 1050,
+      "dev_accuracy": 0.9904761904761905,
+      "target_dev_accuracy": 0.99,
+      "dev_coverage": 0.7888805409466566
+    },
+    "0.995": {
+      "dev_accepted": 939,
+      "dev_accuracy": 0.9957401490947817,
+      "target_dev_accuracy": 0.995,
+      "dev_coverage": 0.7054845980465815
+    }
+  },
+  "frozen_policy": {
+    "minimum_top1_probability": 0.8899687074349664,
+    "minimum_top1_margin": 0.7918947051974184,
+    "minimum_feature_distance_max": 1.739196538925171,
+    "accepted_holdout": 1206,
+    "rejected_holdout": 154,
+    "coverage": 0.8867647058823529,
+    "false_rejection_rate_positive": 0.1132352941176471,
+    "accuracy_accepted": 0.9859038142620232
+  },
+  "interpretation": "Image statistics are associations with fixed gates, not causal explanations. Dataset backgrounds are controlled; field/camera effects cannot be separated without metadata/negative data."
+}

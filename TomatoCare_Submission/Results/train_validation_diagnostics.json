@@ -1,0 +1,128 @@
+{
+  "model_path": "D:\\Downloads\\TomatoCare_Submission\\Model\\tomatocare_logreg.joblib",
+  "model_loaded_without_refitting": true,
+  "features": 2306,
+  "train_samples": 12702,
+  "validation_samples": 2719,
+  "saved_model_train_accuracy": 1.0,
+  "saved_model_validation_accuracy": 0.9573372563442442,
+  "accuracy_gap_train_minus_validation": 0.04266274365575584,
+  "train_report": "                                      precision    recall  f1-score   support\n\n                      bacterial_spot     1.0000    1.0000    1.0000      1488\n                        early_blight     1.0000    1.0000    1.0000       700\n                             healthy     1.0000    1.0000    1.0000      1110\n                         late_blight     1.0000    1.0000    1.0000      1334\n                           leaf_mold     1.0000    1.0000    1.0000       666\n                  septoria_leaf_spot     1.0000    1.0000    1.0000      1239\nspider_mites_two_spotted_spider_mite     1.0000    1.0000    1.0000      1173\n                         target_spot     1.0000    1.0000    1.0000       982\n                 tomato_mosaic_virus     1.0000    1.0000    1.0000       261\n       tomato_yellow_leaf_curl_virus     1.0000    1.0000    1.0000      3749\n\n                            accuracy                         1.0000     12702\n                           macro avg     1.0000    1.0000    1.0000     12702\n                        weighted avg     1.0000    1.0000    1.0000     12702\n",
+  "validation_report": "                                      precision    recall  f1-score   support\n\n                      bacterial_spot     0.9495    0.9436    0.9465       319\n                        early_blight     0.8503    0.8333    0.8418       150\n                             healthy     0.9834    1.0000    0.9916       237\n                         late_blight     0.9422    0.9255    0.9338       282\n                           leaf_mold     0.9792    0.9860    0.9826       143\n                  septoria_leaf_spot     0.9730    0.9474    0.9600       266\nspider_mites_two_spotted_spider_mite     0.9414    0.9602    0.9507       251\n                         target_spot     0.9384    0.9384    0.9384       211\n                 tomato_mosaic_virus     0.9153    0.9643    0.9391        56\n       tomato_yellow_leaf_curl_virus     0.9814    0.9863    0.9839       804\n\n                            accuracy                         0.9573      2719\n                           macro avg     0.9454    0.9485    0.9468      2719\n                        weighted avg     0.9572    0.9573    0.9572      2719\n",
+  "validation_per_class": [
+    {
+      "class": "bacterial_spot",
+      "precision": 0.9495268138801262,
+      "recall": 0.9435736677115988,
+      "f1": 0.9465408805031447,
+      "support": 319
+    },
+    {
+      "class": "early_blight",
+      "precision": 0.8503401360544217,
+      "recall": 0.8333333333333334,
+      "f1": 0.8417508417508418,
+      "support": 150
+    },
+    {
+      "class": "healthy",
+      "precision": 0.983402489626556,
+      "recall": 1.0,
+      "f1": 0.9916317991631799,
+      "support": 237
+    },
+    {
+      "class": "late_blight",
+      "precision": 0.9422382671480144,
+      "recall": 0.925531914893617,
+      "f1": 0.9338103756708408,
+      "support": 282
+    },
+    {
+      "class": "leaf_mold",
+      "precision": 0.9791666666666666,
+      "recall": 0.986013986013986,
+      "f1": 0.9825783972125436,
+      "support": 143
+    },
+    {
+      "class": "septoria_leaf_spot",
+      "precision": 0.972972972972973,
+      "recall": 0.9473684210526315,
+      "f1": 0.96,
+      "support": 266
+    },
+    {
+      "class": "spider_mites_two_spotted_spider_mite",
+      "precision": 0.94140625,
+      "recall": 0.9601593625498008,
+      "f1": 0.9506903353057199,
+      "support": 251
+    },
+    {
+      "class": "target_spot",
+      "precision": 0.9383886255924171,
+      "recall": 0.9383886255924171,
+      "f1": 0.9383886255924171,
+      "support": 211
+    },
+    {
+      "class": "tomato_mosaic_virus",
+      "precision": 0.9152542372881356,
+      "recall": 0.9642857142857143,
+      "f1": 0.9391304347826087,
+      "support": 56
+    },
+    {
+      "class": "tomato_yellow_leaf_curl_virus",
+      "precision": 0.9814356435643564,
+      "recall": 0.986318407960199,
+      "f1": 0.9838709677419355,
+      "support": 804
+    }
+  ],
+  "diagnostic_learning_curve": {
+    "method": "stratified subsets of existing training split; cloned pipeline; validation split fixed",
+    "fractions": [
+      0.2,
+      0.4,
+      0.6,
+      0.8,
+      1.0
+    ],
+    "train_samples": [
+      2541,
+      5081,
+      7621,
+      10161,
+      12702
+    ],
+    "train_accuracy": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "validation_accuracy": [
+      0.9080544317763883,
+      0.9374770136079441,
+      0.9418904008826775,
+      0.9499816108863552,
+      0.9573372563442442
+    ]
+  },
+  "validation_ovr_roc_auc_by_class": {
+    "bacterial_spot": 0.9982432079414837,
+    "early_blight": 0.9853068638899701,
+    "healthy": 0.9997075993567186,
+    "late_blight": 0.996197801622155,
+    "leaf_mold": 0.9997366763671112,
+    "septoria_leaf_spot": 0.9993256684311675,
+    "spider_mites_two_spotted_spider_mite": 0.9984163830900062,
+    "target_spot": 0.9978117417628518,
+    "tomato_mosaic_virus": 0.9998524757255511,
+    "tomato_yellow_leaf_curl_virus": 0.9994303937232896
+  },
+  "validation_macro_ovr_roc_auc": 0.9974028811910303
+}

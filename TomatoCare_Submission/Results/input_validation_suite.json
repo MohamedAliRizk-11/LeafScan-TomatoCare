@@ -1,0 +1,198 @@
+{
+  "synthetic_cases": {
+    "solid_black": {
+      "accepted": false,
+      "reason": "low_quality_image",
+      "message": "Image is nearly blank, too dark, or overexposed. Retake it with even lighting."
+    },
+    "solid_white": {
+      "accepted": false,
+      "reason": "low_quality_image",
+      "message": "Image is nearly blank, too dark, or overexposed. Retake it with even lighting."
+    },
+    "uniform_gray": {
+      "accepted": false,
+      "reason": "low_quality_image",
+      "message": "Image is nearly blank, too dark, or overexposed. Retake it with even lighting."
+    },
+    "random_noise_synthetic": {
+      "accepted": false,
+      "reason": "out_of_feature_range",
+      "distance": 31.938732147216797,
+      "top1_probability": 0.9999999997250357,
+      "margin": 0.9999999994500945,
+      "suggested_class_for_audit_only": "healthy"
+    },
+    "severely_blurred_tomato_leaf": {
+      "accepted": false,
+      "reason": "low_quality_image",
+      "message": "Image is too blurry to analyze. Retake it in focus."
+    }
+  },
+  "validation_positive_holdout": {
+    "n": 1360,
+    "accepted": 1067,
+    "rejected": 293,
+    "coverage": 0.7845588235294118,
+    "false_reject_rate_positive": 0.21544117647058825,
+    "accuracy_on_accepted": 0.9915651358950328,
+    "rejection_reasons": {
+      "uncertain_prediction": 259,
+      "out_of_feature_range": 19,
+      "low_quality_image": 15
+    },
+    "per_class_counts": {
+      "bacterial_spot": {
+        "accepted": 128,
+        "rejected": 32
+      },
+      "early_blight": {
+        "accepted": 44,
+        "rejected": 31
+      },
+      "healthy": {
+        "accepted": 110,
+        "rejected": 9
+      },
+      "late_blight": {
+        "accepted": 84,
+        "rejected": 57
+      },
+      "leaf_mold": {
+        "accepted": 57,
+        "rejected": 14
+      },
+      "septoria_leaf_spot": {
+        "accepted": 98,
+        "rejected": 35
+      },
+      "spider_mites_two_spotted_spider_mite": {
+        "accepted": 97,
+        "rejected": 29
+      },
+      "target_spot": {
+        "accepted": 77,
+        "rejected": 28
+      },
+      "tomato_mosaic_virus": {
+        "accepted": 25,
+        "rejected": 3
+      },
+      "tomato_yellow_leaf_curl_virus": {
+        "accepted": 347,
+        "rejected": 55
+      }
+    },
+    "challenging_examples": [
+      {
+        "accepted": false,
+        "reason": "uncertain_prediction",
+        "distance": 0.8176871538162231,
+        "top1_probability": 0.41900147268482124,
+        "margin": 0.005463866062738132,
+        "suggested_class_for_audit_only": "septoria_leaf_spot",
+        "true_class": "late_blight"
+      },
+      {
+        "accepted": false,
+        "reason": "uncertain_prediction",
+        "distance": 0.7281025052070618,
+        "top1_probability": 0.5008594041349127,
+        "margin": 0.03328092487648454,
+        "suggested_class_for_audit_only": "spider_mites_two_spotted_spider_mite",
+        "true_class": "target_spot"
+      },
+      {
+        "accepted": false,
+        "reason": "uncertain_prediction",
+        "distance": 0.8267436027526855,
+        "top1_probability": 0.519102882335591,
+        "margin": 0.0460725668075625,
+        "suggested_class_for_audit_only": "target_spot",
+        "true_class": "spider_mites_two_spotted_spider_mite"
+      },
+      {
+        "accepted": false,
+        "reason": "uncertain_prediction",
+        "distance": 0.910927414894104,
+        "top1_probability": 0.3779652381059391,
+        "margin": 0.04933098749263887,
+        "suggested_class_for_audit_only": "septoria_leaf_spot",
+        "true_class": "late_blight"
+      },
+      {
+        "accepted": false,
+        "reason": "uncertain_prediction",
+        "distance": 0.8867649435997009,
+        "top1_probability": 0.507946164304214,
+        "margin": 0.050275509245888805,
+        "suggested_class_for_audit_only": "early_blight",
+        "true_class": "late_blight"
+      },
+      {
+        "accepted": false,
+        "reason": "uncertain_prediction",
+        "distance": 0.8506526350975037,
+        "top1_probability": 0.49907399388308626,
+        "margin": 0.055036938572883776,
+        "suggested_class_for_audit_only": "tomato_yellow_leaf_curl_virus",
+        "true_class": "bacterial_spot"
+      },
+      {
+        "accepted": false,
+        "reason": "uncertain_prediction",
+        "distance": 0.9191721677780151,
+        "top1_probability": 0.4894813443224038,
+        "margin": 0.07179836567397097,
+        "suggested_class_for_audit_only": "bacterial_spot",
+        "true_class": "late_blight"
+      },
+      {
+        "accepted": false,
+        "reason": "uncertain_prediction",
+        "distance": 0.7868624329566956,
+        "top1_probability": 0.5367156562828783,
+        "margin": 0.08707641002958216,
+        "suggested_class_for_audit_only": "septoria_leaf_spot",
+        "true_class": "early_blight"
+      },
+      {
+        "accepted": false,
+        "reason": "uncertain_prediction",
+        "distance": 0.8706040382385254,
+        "top1_probability": 0.5298727784774274,
+        "margin": 0.08739032434234323,
+        "suggested_class_for_audit_only": "bacterial_spot",
+        "true_class": "bacterial_spot"
+      },
+      {
+        "accepted": false,
+        "reason": "uncertain_prediction",
+        "distance": 0.7768106460571289,
+        "top1_probability": 0.5456476708797672,
+        "margin": 0.09233361977115373,
+        "suggested_class_for_audit_only": "bacterial_spot",
+        "true_class": "septoria_leaf_spot"
+      }
+    ]
+  },
+  "external_negative_classes": {
+    "non_plant": {
+      "available": false,
+      "count": 0
+    },
+    "non_tomato_leaf": {
+      "available": false,
+      "count": 0
+    },
+    "difficult_tomato": {
+      "available": false,
+      "count": 0
+    },
+    "ambiguous_tomato": {
+      "available": false,
+      "count": 0
+    }
+  },
+  "negative_dataset_limitation": "No collected non-plant or non-tomato images exist in the project dataset. Synthetic cases cannot establish tomato-leaf identification."
+}

@@ -1,0 +1,88 @@
+{
+  "archive": "D:\\Downloads\\TomatoCare_Submission\\Dataset\\TomatoCare_Dataset.zip",
+  "total_images": 18146,
+  "non_image_files": 0,
+  "class_count": 10,
+  "classes": [
+    "bacterial_spot",
+    "early_blight",
+    "healthy",
+    "late_blight",
+    "leaf_mold",
+    "septoria_leaf_spot",
+    "spider_mites_two_spotted_spider_mite",
+    "target_spot",
+    "tomato_mosaic_virus",
+    "tomato_yellow_leaf_curl_virus"
+  ],
+  "class_distribution": {
+    "train": {
+      "bacterial_spot": 1488,
+      "early_blight": 700,
+      "healthy": 1110,
+      "late_blight": 1334,
+      "leaf_mold": 666,
+      "septoria_leaf_spot": 1239,
+      "spider_mites_two_spotted_spider_mite": 1173,
+      "target_spot": 982,
+      "tomato_mosaic_virus": 261,
+      "tomato_yellow_leaf_curl_virus": 3749
+    },
+    "val": {
+      "bacterial_spot": 319,
+      "early_blight": 150,
+      "healthy": 237,
+      "late_blight": 282,
+      "leaf_mold": 143,
+      "septoria_leaf_spot": 266,
+      "spider_mites_two_spotted_spider_mite": 251,
+      "target_spot": 211,
+      "tomato_mosaic_virus": 56,
+      "tomato_yellow_leaf_curl_virus": 804
+    },
+    "test": {
+      "bacterial_spot": 320,
+      "early_blight": 150,
+      "healthy": 238,
+      "late_blight": 285,
+      "leaf_mold": 143,
+      "septoria_leaf_spot": 266,
+      "spider_mites_two_spotted_spider_mite": 252,
+      "target_spot": 211,
+      "tomato_mosaic_virus": 56,
+      "tomato_yellow_leaf_curl_virus": 804
+    }
+  },
+  "split_totals": {
+    "train": 12702,
+    "val": 2719,
+    "test": 2725
+  },
+  "split_percentages": {
+    "train": 70.0,
+    "val": 14.98,
+    "test": 15.02
+  },
+  "corrupted_images": 0,
+  "exact_duplicate_groups": 0,
+  "exact_duplicate_cross_split_groups": 0,
+  "near_duplicate_threshold": 4,
+  "near_duplicate_pairs": 42,
+  "near_duplicate_same_class": 34,
+  "near_duplicate_cross_class": 8,
+  "near_duplicate_by_split_pair": {
+    "train_val": 14,
+    "train_test": 24,
+    "val_test": 4
+  },
+  "train_imbalance_ratio": 14.363984674329503,
+  "formats": {
+    "JPEG": 18146
+  },
+  "color_modes": {
+    "RGB": 18146
+  },
+  "image_dimensions": {
+    "256x256": 18146
+  }
+}

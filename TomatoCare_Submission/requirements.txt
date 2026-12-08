@@ -1,0 +1,7 @@
+numpy
+scikit-learn==1.8.0
+scikit-image
+opencv-python-headless
+matplotlib
+joblib
+pillow

@@ -1,0 +1,16 @@
+                                      precision    recall  f1-score   support
+
+                      bacterial_spot     1.0000    1.0000    1.0000      1488
+                        early_blight     1.0000    1.0000    1.0000       700
+                             healthy     1.0000    1.0000    1.0000      1110
+                         late_blight     1.0000    1.0000    1.0000      1334
+                           leaf_mold     1.0000    1.0000    1.0000       666
+                  septoria_leaf_spot     1.0000    1.0000    1.0000      1239
+spider_mites_two_spotted_spider_mite     1.0000    1.0000    1.0000      1173
+                         target_spot     1.0000    1.0000    1.0000       982
+                 tomato_mosaic_virus     1.0000    1.0000    1.0000       261
+       tomato_yellow_leaf_curl_virus     1.0000    1.0000    1.0000      3749
+
+                            accuracy                         1.0000     12702
+                           macro avg     1.0000    1.0000    1.0000     12702
+                        weighted avg     1.0000    1.0000    1.0000     12702

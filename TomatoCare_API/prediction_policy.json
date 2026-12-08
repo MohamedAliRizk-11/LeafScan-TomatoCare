@@ -1,0 +1,14 @@
+{
+  "source": "original VALIDATION split, deterministic 50/50 development/holdout",
+  "model_sha256": "A3406127E60EFAA66DCDCFDD3F4923E3008F07093B4968CC0F564842622A826A",
+  "centroid_sha256": "985A42AB02742869215E13E4018615BF16A6E78424A290C2250CC61E5AE98A95",
+  "selection_rule": "maximize development coverage subject to >=98.5% accepted accuracy",
+  "minimum_top1_probability": 0.8899687074349664,
+  "minimum_top1_margin": 0.7918947051974184,
+  "feature_distance_cutoff": 1.739196538925171,
+  "validation_holdout_accepted_accuracy": 0.9859038142620232,
+  "validation_holdout_coverage": 0.8867647058823529,
+  "warning": "Threshold only estimates selective correctness on positive PlantVillage-like images; it is not OOD or tomato-leaf detection.",
+  "selection_target_development_accuracy": 0.985,
+  "selection_method": "max development coverage at >=98.5% development accuracy; stratified 50/50 validation split seed 20261201"
+}
